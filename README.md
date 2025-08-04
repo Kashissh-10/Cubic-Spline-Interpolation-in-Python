@@ -1,5 +1,3 @@
-# Cubic-Spline-Interpolation-in-Python
-
 In this project, I have implemented Cubic Spline Interpolation in Python to fit smooth, piecewise third-degree polynomials across a series of data points. Unlike linear or polynomial interpolation, cubic splines ensure both continuity and smoothness in the function and its first two derivatives, making them ideal for financial time series, engineering data, and scientific measurements.
 
 # Key features:
